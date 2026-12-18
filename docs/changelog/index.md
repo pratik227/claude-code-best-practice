@@ -17,6 +17,9 @@ This section tracks the drift audit history for each best practice report. Every
 | [Settings](./settings) | Settings keys, environment variables, permissions, sandbox, and hierarchy changes |
 | [Concepts](./concepts) | README CONCEPTS table -- missing concepts, broken URLs, badge accuracy, and description drift |
 | [Development Workflows](./development-workflows) | Community workflow repos -- star counts, feature counts, and sort order updates |
+| [Agent Collections](./agent-collections) | Community agent collection repos -- star counts, agent counts, and additions |
+| [Skill Collections](./skill-collections) | Community skill collection repos -- star counts, skill counts, and additions |
+| [Cross-Model Workflows](./cross-model-workflows) | Cross-model (Claude Code + other models) bridge repos -- routers, plugins, and additions |
 
 ## How to Read These Changelogs
 

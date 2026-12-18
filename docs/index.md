@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "Claude Code"
   text: "Best Practices"
-  tagline: Comprehensive guide to Claude Code configuration, workflows, and best practices
+  tagline: From vibe coding to agentic engineering — a comprehensive guide to Claude Code configuration, workflows, and best practices
   image:
     src: /claude-jumping.svg
     alt: Claude Code
@@ -62,17 +62,17 @@ features:
     linkText: View guides
   - icon: 📝
     title: Tips & Tricks
-    details: 60+ tips from Boris Cherny and the Claude Code team on getting the most out of Claude Code.
+    details: 80+ tips from Boris Cherny, Thariq, the Claude Code team, and the community on getting the most out of Claude Code.
     link: /tips/boris-13-tips-jan-26
     linkText: Browse tips
   - icon: 📊
     title: Deep Dive Reports
-    details: In-depth analysis of advanced tool use, agent memory, rate limits, and more.
+    details: In-depth analysis of advanced tool use, agent memory, rate limits, why the harness matters, and more.
     link: /reports/agent-command-skill
     linkText: Read reports
   - icon: 🎥
     title: Video Transcripts
-    details: Key insights from talks by Boris Cherny at Y Combinator, Lenny's Podcast, and more.
+    details: Key insights from talks by Boris Cherny, Andrej Karpathy, Matt Pocock, and more.
     link: /videos/boris-y-combinator
     linkText: Watch & read
   - icon: 🚀
@@ -85,12 +85,12 @@ features:
 ## At a Glance
 
 <StatsGrid :stats="[
-  { icon: 'tabler:file-text', value: '52', label: 'Doc Pages', color: '#D97706' },
+  { icon: 'tabler:file-text', value: '60+', label: 'Doc Pages', color: '#D97706' },
   { icon: 'tabler:settings', value: '60+', label: 'Settings', color: '#2563eb' },
   { icon: 'tabler:terminal-2', value: '65', label: 'Commands', color: '#16a34a' },
   { icon: 'tabler:variable', value: '170+', label: 'Env Vars', color: '#9333ea' },
-  { icon: 'tabler:bulb', value: '69', label: 'Tips', color: '#ea580c' },
-  { icon: 'tabler:video', value: '6', label: 'Video Talks', color: '#dc2626' },
+  { icon: 'tabler:bulb', value: '84', label: 'Tips', color: '#ea580c' },
+  { icon: 'tabler:video', value: '8', label: 'Video Talks', color: '#dc2626' },
 ]" />
 
 ## Concepts
@@ -103,9 +103,12 @@ features:
   { name: 'Hooks', icon: 'tabler:webhook', description: 'Event-driven handlers triggered by Claude Code lifecycle events', link: '/best-practices/settings' },
   { name: 'MCP Servers', icon: 'tabler:plug', description: 'Model Context Protocol integrations (Playwright, Context7, DeepWiki)', link: '/best-practices/mcp' },
   { name: 'Settings', icon: 'tabler:adjustments', description: '5-level configuration hierarchy from managed to global', link: '/best-practices/settings' },
-  { name: 'Memory', icon: 'tabler:brain', description: 'Persistent context via CLAUDE.md with monorepo loading strategies', link: '/best-practices/memory' },
+  { name: 'Memory', icon: 'tabler:brain', description: 'Persistent context via CLAUDE.md, AGENTS.md, and .claude/rules with monorepo loading strategies', link: '/best-practices/memory' },
+  { name: 'Sessions', icon: 'tabler:history', description: 'Resume, continue, and branch conversations (--resume, --continue, /resume, /branch)', link: 'https://code.claude.com/docs/en/sessions' },
+  { name: 'Context Window', icon: 'tabler:stack-2', description: 'Manage context with /compact, /clear, and /context', link: 'https://code.claude.com/docs/en/context-window' },
   { name: 'CLI Flags', icon: 'tabler:flag', description: '40+ startup flags and environment variables', link: '/best-practices/cli-startup-flags' },
   { name: 'Power-Ups', icon: 'tabler:rocket', description: 'Interactive lessons teaching Claude Code features', link: '/best-practices/power-ups' },
+  { name: 'Prompt Library', icon: 'tabler:book', description: 'Official library of example prompts from the Claude Code docs', link: 'https://code.claude.com/docs/en/prompt-library' },
 ]" />
 
 ## Orchestration Pattern

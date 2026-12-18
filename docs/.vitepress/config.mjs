@@ -40,6 +40,7 @@ export default withMermaid(defineConfig({
         items: [
           { text: 'Introduction', link: '/guide/' },
           { text: 'Day 0 - Setup', link: '/guide/day0' },
+          { text: 'Day 1 - First Conversation', link: '/guide/day1' },
           { text: 'macOS Setup', link: '/guide/mac' },
           { text: 'Windows Setup', link: '/guide/windows' },
           { text: 'Linux Setup', link: '/guide/linux' },
@@ -68,6 +69,7 @@ export default withMermaid(defineConfig({
           { text: 'Subagents', link: '/implementation/subagents' },
           { text: 'Agent Teams', link: '/implementation/agent-teams' },
           { text: 'Scheduled Tasks', link: '/implementation/scheduled-tasks' },
+          { text: 'Goal', link: '/implementation/goal' },
         ]
       },
       {
@@ -93,6 +95,9 @@ export default withMermaid(defineConfig({
           { text: 'Skills in Monorepos', link: '/reports/skills-monorepos' },
           { text: 'Usage & Rate Limits', link: '/reports/usage-rate-limits' },
           { text: 'LLM Day-to-Day Degradation', link: '/reports/llm-degradation' },
+          { text: 'Spinner Verbs & Tips', link: '/reports/spinner-verbs-and-tips' },
+          { text: 'Weather Reporter Redesign Journey', link: '/reports/weather-reporter-redesign' },
+          { text: 'Why the Harness Is Important', link: '/reports/why-harness-is-important' },
         ]
       },
       {
@@ -106,6 +111,8 @@ export default withMermaid(defineConfig({
           { text: 'Skills Best Practices - Mar 2026 (Thariq)', link: '/tips/thariq-tips-mar-26' },
           { text: '2 Tips - Mar 25, 2026 (Boris)', link: '/tips/boris-2-tips-mar-25-26' },
           { text: '15 Hidden Features - Mar 2026 (Boris)', link: '/tips/boris-15-tips-mar-26' },
+          { text: '6 Tips - Apr 16, 2026 (Boris)', link: '/tips/boris-6-tips-apr-16-26' },
+          { text: 'Session Management - Apr 16, 2026 (Thariq)', link: '/tips/thariq-tips-apr-16-26' },
         ]
       },
       {
@@ -118,6 +125,8 @@ export default withMermaid(defineConfig({
           { text: 'Boris x Lenny\'s Podcast (Feb 2026)', link: '/videos/boris-lennys-podcast' },
           { text: 'Boris x Pragmatic Engineer (Mar 2026)', link: '/videos/boris-pragmatic-engineer' },
           { text: 'Dex x MLOps Community (Mar 2026)', link: '/videos/dex-mlops-community' },
+          { text: 'Matt Pocock Workshop (Apr 2026)', link: '/videos/matt-pocock' },
+          { text: 'Karpathy x AI Engineer (May 2026)', link: '/videos/karpathy-ai-engineer' },
         ]
       },
       {
@@ -131,6 +140,9 @@ export default withMermaid(defineConfig({
           { text: 'Settings', link: '/changelog/settings' },
           { text: 'Concepts', link: '/changelog/concepts' },
           { text: 'Dev Workflows', link: '/changelog/development-workflows' },
+          { text: 'Agent Collections', link: '/changelog/agent-collections' },
+          { text: 'Skill Collections', link: '/changelog/skill-collections' },
+          { text: 'Cross-Model Workflows', link: '/changelog/cross-model-workflows' },
         ]
       },
     ],
